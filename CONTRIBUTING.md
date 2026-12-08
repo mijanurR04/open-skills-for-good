@@ -17,13 +17,13 @@ A skill merges only if it has all five files:
 And it must pass the honesty rules: no invented statistics, prices,
 stories, certifications or religious references. Mark missing facts as
 blanks to fill. A skill that has not been tested on a real task does not
-merge, tell us in the pull request what real task you tested it on.
+merge; tell us in the pull request what real task you tested it on.
 
 ## Easiest first contributions
 
 - Translate a skill's examples into your language.
 - Add a worked example from your own classroom, charity or restaurant.
-- Fix a prompt that gave you bad output, show the bad output in the issue.
+- Fix a prompt that gave you bad output; show the bad output in the issue.
 - Request a skill your community needs.
 
 ## How to submit
