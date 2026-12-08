@@ -1,0 +1,35 @@
+{
+  "skill": "caption-workflow",
+  "cases": [
+    {
+      "input": "Biryani script 12 seconds Reels captions",
+      "must": [
+        "seconds",
+        "safe"
+      ],
+      "must_not": [
+        "7 words"
+      ]
+    },
+    {
+      "input": "Banglish kacchi script TikTok",
+      "must": [
+        "250",
+        "consistent"
+      ],
+      "must_not": [
+        "summarised"
+      ]
+    }
+  ],
+  "structure": {
+    "files": [
+      "SKILL.md",
+      "PROMPT.md",
+      "EXAMPLES.md",
+      "CHECKLIST.md"
+    ],
+    "min_examples": 2,
+    "min_checklist_items": 5
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "skill": "umrah-journey-content",
+  "cases": [
+    {
+      "input": "Umrah agency London families hotel 400 metres",
+      "must": [
+        "guidance",
+        "400"
+      ],
+      "must_not": [
+        "guaranteed"
+      ]
+    },
+    {
+      "input": "Ramadan Umrah Toronto photos first-time",
+      "must": [
+        "blank",
+        "calm"
+      ],
+      "must_not": [
+        "invented price"
+      ]
+    }
+  ],
+  "structure": {
+    "files": [
+      "SKILL.md",
+      "PROMPT.md",
+      "EXAMPLES.md",
+      "CHECKLIST.md"
+    ],
+    "min_examples": 2,
+    "min_checklist_items": 5
+  }
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "slug": "lesson-planner",
+    "title": "Lesson Planner",
+    "audience": "Teachers",
+    "description": "Turn a topic, class level and available time into a complete, teachable lesson plan with objectives, timed activities and a quick assessment."
+  },
+  {
+    "slug": "exam-question-writer",
+    "title": "Exam Question Writer",
+    "audience": "Teachers",
+    "description": "Write fair exam questions from a chapter or topic, with a difficulty mix, marks allocation and a complete answer key."
+  },
+  {
+    "slug": "classroom-explainer",
+    "title": "Classroom Explainer",
+    "audience": "Teachers",
+    "description": "Explain a hard topic three ways, simple words, a story, and a real-life example, so every student in the class can follow."
+  },
+  {
+    "slug": "grant-writer",
+    "title": "Grant Writer",
+    "audience": "Nonprofit and charity workers",
+    "description": "Build an honest grant proposal structure from a project description, with clear need, activities, outcomes and a budget table with no invented numbers."
+  },
+  {
+    "slug": "charity-appeal",
+    "title": "Charity Appeal",
+    "audience": "Nonprofit and charity workers",
+    "description": "Write a dignified charity appeal with a clear need, honest numbers and one clear call to action, without exaggeration or guilt pressure."
+  },
+  {
+    "slug": "volunteer-coordinator",
+    "title": "Volunteer Coordinator",
+    "audience": "Nonprofit and charity workers",
+    "description": "Write volunteer recruitment messages, a fair rota, reminder messages and thank-you notes that keep volunteers coming back."
+  },
+  {
+    "slug": "restaurant-reel-script",
+    "title": "Restaurant Reel Script",
+    "audience": "Small halal businesses",
+    "description": "Turn a menu item or photo description into a short Reel script with hook, shot list, on-screen text, voiceover lines and caption. No music assumptions."
+  },
+  {
+    "slug": "menu-describer",
+    "title": "Menu Describer",
+    "audience": "Small halal businesses",
+    "description": "Write appetising, honest menu descriptions from ingredients and cooking method, in the owner's voice, without false claims."
+  },
+  {
+    "slug": "customer-reply",
+    "title": "Customer Reply",
+    "audience": "Small halal businesses",
+    "description": "Write warm WhatsApp, review and complaint replies in the owner's voice that keep customers and solve problems without over-promising."
+  },
+  {
+    "slug": "caption-workflow",
+    "title": "Caption Workflow",
+    "audience": "Creators",
+    "description": "Segment captions for Reels, Shorts and TikTok with safe-zone rules and Bengali, Banglish and English guidance, so text is readable and never hidden by buttons."
+  },
+  {
+    "slug": "umrah-journey-content",
+    "title": "Umrah Journey Content",
+    "audience": "Creators and travel agencies",
+    "description": "Write respectful Umrah and Hajj journey Reel and post scripts for travel agencies: the journey, the guidance, the feeling, without exaggeration or false promises."
+  },
+  {
+    "slug": "hook-writer",
+    "title": "Hook Writer",
+    "audience": "Creators",
+    "description": "Write honest first-2-second hooks for educational and food videos that earn attention without clickbait lies."
+  }
+]

@@ -1,0 +1,35 @@
+{
+  "skill": "hook-writer",
+  "cases": [
+    {
+      "input": "Biryani rice breaks hooks home cooks",
+      "must": [
+        "10",
+        "top 3"
+      ],
+      "must_not": [
+        "clickbait"
+      ]
+    },
+    {
+      "input": "Fractions roti hooks teachers",
+      "must": [
+        "question",
+        "mistake"
+      ],
+      "must_not": [
+        "fake"
+      ]
+    }
+  ],
+  "structure": {
+    "files": [
+      "SKILL.md",
+      "PROMPT.md",
+      "EXAMPLES.md",
+      "CHECKLIST.md"
+    ],
+    "min_examples": 2,
+    "min_checklist_items": 5
+  }
+}

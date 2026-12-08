@@ -1,0 +1,34 @@
+{
+  "skill": "customer-reply",
+  "cases": [
+    {
+      "input": "Cold food late delivery complaint replacement",
+      "must": [
+        "sorry",
+        "replace"
+      ],
+      "must_not": [
+        "blame"
+      ]
+    },
+    {
+      "input": "Positive biryani review reply",
+      "must": [
+        "thank"
+      ],
+      "must_not": [
+        "refund"
+      ]
+    }
+  ],
+  "structure": {
+    "files": [
+      "SKILL.md",
+      "PROMPT.md",
+      "EXAMPLES.md",
+      "CHECKLIST.md"
+    ],
+    "min_examples": 2,
+    "min_checklist_items": 5
+  }
+}

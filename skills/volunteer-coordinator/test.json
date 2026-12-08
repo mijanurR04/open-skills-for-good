@@ -1,0 +1,36 @@
+{
+  "skill": "volunteer-coordinator",
+  "cases": [
+    {
+      "input": "Food distribution Saturday volunteers rota",
+      "must": [
+        "rota",
+        "reminder",
+        "thank"
+      ],
+      "must_not": [
+        "payment promised"
+      ]
+    },
+    {
+      "input": "Homework club weekly volunteers",
+      "must": [
+        "rota",
+        "safeguarding"
+      ],
+      "must_not": [
+        "personal numbers"
+      ]
+    }
+  ],
+  "structure": {
+    "files": [
+      "SKILL.md",
+      "PROMPT.md",
+      "EXAMPLES.md",
+      "CHECKLIST.md"
+    ],
+    "min_examples": 2,
+    "min_checklist_items": 5
+  }
+}

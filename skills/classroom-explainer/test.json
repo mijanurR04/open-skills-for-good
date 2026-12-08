@@ -1,0 +1,37 @@
+{
+  "skill": "classroom-explainer",
+  "cases": [
+    {
+      "input": "Moon phases Class 5",
+      "must": [
+        "story",
+        "misunderstanding",
+        "check"
+      ],
+      "must_not": [
+        "jargon"
+      ]
+    },
+    {
+      "input": "Profit and loss Class 6",
+      "must": [
+        "simple",
+        "example",
+        "expected"
+      ],
+      "must_not": [
+        "mocking"
+      ]
+    }
+  ],
+  "structure": {
+    "files": [
+      "SKILL.md",
+      "PROMPT.md",
+      "EXAMPLES.md",
+      "CHECKLIST.md"
+    ],
+    "min_examples": 2,
+    "min_checklist_items": 5
+  }
+}

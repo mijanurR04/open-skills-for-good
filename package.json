@@ -1,0 +1,31 @@
+{
+  "name": "open-skills-for-good",
+  "version": "0.1.0",
+  "description": "Free tested AI prompts and agent skills for teachers, nonprofits, small halal businesses and creators.",
+  "license": "MIT",
+  "author": "Mijanur Rahman Jisan",
+  "bin": {
+    "open-skills-for-good": "bin/cli.js"
+  },
+  "files": [
+    "bin",
+    "skills",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/structure.test.js test/cli.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "claude",
+    "skills",
+    "prompts",
+    "teachers",
+    "nonprofit",
+    "halal",
+    "creators"
+  ]
+}

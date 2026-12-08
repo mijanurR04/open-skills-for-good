@@ -1,0 +1,37 @@
+{
+  "skill": "charity-appeal",
+  "cases": [
+    {
+      "input": "Winter blankets 200 elderly taka",
+      "must": [
+        "blanket",
+        "total",
+        "donate"
+      ],
+      "must_not": [
+        "guilt"
+      ]
+    },
+    {
+      "input": "Ramadan food packs 100 families",
+      "must": [
+        "pack",
+        "deadline",
+        "report"
+      ],
+      "must_not": [
+        "invented story"
+      ]
+    }
+  ],
+  "structure": {
+    "files": [
+      "SKILL.md",
+      "PROMPT.md",
+      "EXAMPLES.md",
+      "CHECKLIST.md"
+    ],
+    "min_examples": 2,
+    "min_checklist_items": 5
+  }
+}

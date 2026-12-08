@@ -1,0 +1,35 @@
+{
+  "skill": "menu-describer",
+  "cases": [
+    {
+      "input": "Lamb karahi menu description",
+      "must": [
+        "wok",
+        "serves"
+      ],
+      "must_not": [
+        "organic"
+      ]
+    },
+    {
+      "input": "Chicken tikka wrap description",
+      "must": [
+        "charcoal",
+        "mild"
+      ],
+      "must_not": [
+        "gluten-free"
+      ]
+    }
+  ],
+  "structure": {
+    "files": [
+      "SKILL.md",
+      "PROMPT.md",
+      "EXAMPLES.md",
+      "CHECKLIST.md"
+    ],
+    "min_examples": 2,
+    "min_checklist_items": 5
+  }
+}

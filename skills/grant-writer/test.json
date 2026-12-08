@@ -1,0 +1,36 @@
+{
+  "skill": "grant-writer",
+  "cases": [
+    {
+      "input": "Tube wells 3 villages budget taka",
+      "must": [
+        "budget",
+        "TO CONFIRM",
+        "indicators"
+      ],
+      "must_not": [
+        "invented"
+      ]
+    },
+    {
+      "input": "Homework club 40 children pounds",
+      "must": [
+        "objectives",
+        "total"
+      ],
+      "must_not": [
+        "exaggerated"
+      ]
+    }
+  ],
+  "structure": {
+    "files": [
+      "SKILL.md",
+      "PROMPT.md",
+      "EXAMPLES.md",
+      "CHECKLIST.md"
+    ],
+    "min_examples": 2,
+    "min_checklist_items": 5
+  }
+}

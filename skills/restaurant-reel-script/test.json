@@ -1,0 +1,36 @@
+{
+  "skill": "restaurant-reel-script",
+  "cases": [
+    {
+      "input": "Chicken biryani Reel clips steam family",
+      "must": [
+        "hook",
+        "shot",
+        "caption"
+      ],
+      "must_not": [
+        "invented price"
+      ]
+    },
+    {
+      "input": "Burger photos only Reel",
+      "must": [
+        "photo",
+        "end card"
+      ],
+      "must_not": [
+        "drone"
+      ]
+    }
+  ],
+  "structure": {
+    "files": [
+      "SKILL.md",
+      "PROMPT.md",
+      "EXAMPLES.md",
+      "CHECKLIST.md"
+    ],
+    "min_examples": 2,
+    "min_checklist_items": 5
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "skill": "lesson-planner",
+  "cases": [
+    {
+      "input": "Fractions Class 4 40 minutes",
+      "must": [
+        "objective",
+        "exit check",
+        "homework"
+      ],
+      "must_not": [
+        "curriculum code"
+      ]
+    },
+    {
+      "input": "Photosynthesis Class 7 45 minutes blackboard only",
+      "must": [
+        "timed",
+        "pair",
+        "answers"
+      ],
+      "must_not": [
+        "projector required"
+      ]
+    }
+  ],
+  "structure": {
+    "files": [
+      "SKILL.md",
+      "PROMPT.md",
+      "EXAMPLES.md",
+      "CHECKLIST.md"
+    ],
+    "min_examples": 2,
+    "min_checklist_items": 5
+  }
+}

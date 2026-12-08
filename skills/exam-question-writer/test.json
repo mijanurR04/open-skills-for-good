@@ -1,0 +1,36 @@
+{
+  "skill": "exam-question-writer",
+  "cases": [
+    {
+      "input": "Water cycle Class 6 25 marks MCQ short",
+      "must": [
+        "answer key",
+        "marks",
+        "time"
+      ],
+      "must_not": [
+        "no answer key"
+      ]
+    },
+    {
+      "input": "Present simple Class 5 20 marks",
+      "must": [
+        "answer key",
+        "marking"
+      ],
+      "must_not": [
+        "trick"
+      ]
+    }
+  ],
+  "structure": {
+    "files": [
+      "SKILL.md",
+      "PROMPT.md",
+      "EXAMPLES.md",
+      "CHECKLIST.md"
+    ],
+    "min_examples": 2,
+    "min_checklist_items": 5
+  }
+}
