@@ -6,8 +6,8 @@ const path = require("path");
 const ROOT = path.join(__dirname, "..");
 const index = JSON.parse(fs.readFileSync(path.join(ROOT, "skills/index.json"), "utf8"));
 
-test("index lists 12 skills", () => {
-  assert.strictEqual(index.length, 12);
+test("index lists 13 skills", () => {
+  assert.strictEqual(index.length, 13);
 });
 
 for (const skill of index) {

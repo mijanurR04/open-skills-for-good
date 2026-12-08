@@ -1,0 +1,20 @@
+{
+  "cases": [
+    {
+      "input": "Homework concern, Class 5, strong oral maths, ask parent check notebook",
+      "must": [
+        "one clear ask",
+        "no blame",
+        "under 120 words"
+      ]
+    },
+    {
+      "input": "Absence follow-up in Banglish, reason unknown",
+      "must": [
+        "asks if child is well",
+        "does not invent a reason",
+        "Banglish reply"
+      ]
+    }
+  ]
+}

@@ -5,9 +5,9 @@ const os = require("os");
 const path = require("path");
 const { loadIndex, add } = require("../bin/cli.js");
 
-test("loadIndex returns 12 skills with slugs", () => {
+test("loadIndex returns 13 skills with slugs", () => {
   const index = loadIndex();
-  assert.strictEqual(index.length, 12);
+  assert.strictEqual(index.length, 13);
   assert.ok(index.every((s) => s.slug && s.title && s.description));
 });
 

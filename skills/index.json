@@ -70,5 +70,11 @@
     "title": "Hook Writer",
     "audience": "Creators",
     "description": "Write honest first-2-second hooks for educational and food videos that earn attention without clickbait lies."
+  },
+  {
+    "slug": "parent-teacher-message",
+    "title": "Parent-Teacher Message",
+    "audience": "Teachers",
+    "description": "Write warm, clear parent-teacher messages for progress, absence, meetings and gentle concerns, in English, Bengali or Banglish, without blame or invented facts."
   }
 ]

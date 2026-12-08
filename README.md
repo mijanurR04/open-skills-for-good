@@ -41,7 +41,7 @@ work) and an exit check with answers, ready to adapt for your class. Every
 skill works the same way, and every skill ships with two worked examples like
 this one so you can judge the output before you trust it.
 
-## Skills (12)
+## Skills (13)
 
 | Skill | For | What it does |
 | --- | --- | --- |
@@ -57,6 +57,7 @@ this one so you can judge the output before you trust it.
 | [Caption Workflow](skills/caption-workflow/SKILL.md) | Creators | Segment captions for Reels, Shorts and TikTok with safe-zone rules and Bengali, Banglish and English guidance, so text is readable and never hidden by buttons. |
 | [Umrah Journey Content](skills/umrah-journey-content/SKILL.md) | Creators and travel agencies | Write respectful Umrah and Hajj journey Reel and post scripts for travel agencies: the journey, the guidance, the feeling, without exaggeration or false promises. |
 | [Hook Writer](skills/hook-writer/SKILL.md) | Creators | Write honest first-2-second hooks for educational and food videos that earn attention without clickbait lies. |
+| [Parent-Teacher Message](skills/parent-teacher-message/SKILL.md) | Teachers | Write warm, clear parent-teacher messages for progress, absence, meetings and gentle concerns, in English, Bengali or Banglish, without blame or invented facts. |
 
 ## Quality bar
 
