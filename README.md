@@ -27,6 +27,20 @@ Or by hand: copy any folder from `skills/` into your agent's skills
 directory, or open its `PROMPT.md` and paste the prompt into Claude or any
 AI assistant. Every skill works both ways.
 
+## Try it in 2 minutes
+
+No install needed. Open [Lesson Planner PROMPT.md](skills/lesson-planner/PROMPT.md),
+paste it into Claude or any AI assistant, and give it your topic, class level
+and available time. Example input:
+
+> Topic: Fractions, half and quarter. Maths, Class 4, age 9 to 10. 40 minutes.
+> Students can count and share equally. Materials: blackboard, paper circles.
+
+You get back objectives, timed activities (hook, teach, pairs, independent
+work) and an exit check with answers, ready to adapt for your class. Every
+skill works the same way, and every skill ships with two worked examples like
+this one so you can judge the output before you trust it.
+
 ## Skills (12)
 
 | Skill | For | What it does |
